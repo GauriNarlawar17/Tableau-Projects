@@ -13,10 +13,10 @@ A first data analytics portfolio project exploring popular Asian dramas across c
 - **Report:** An 8-section analytics report covering problem statement, dataset overview, preprocessing, dashboards, calculated fields, insights, assumptions/recommendations, and conclusion[cite: 1, 2, 3].
 
 ## Tools Used
-- Python (`pandas`, `re`, `numpy`), Jupyter Notebook
+- Python (`pandas`, `numpy`), Jupyter Notebook
 - Microsoft Excel
 - Tableau
 
 ## Notes
 - KPI totals in Tableau (e.g., 4,982 dramas) can differ slightly from raw Excel counts (4,999 rows) due to filtering or missing values[cite: 4, 5].
-- Empty/sparse columns (`Column1`–`Column3`, some dates/ratings) are noted as data quality limitations.
+
